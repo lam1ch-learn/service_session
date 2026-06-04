@@ -1,0 +1,6 @@
+target/
+*.log
+otp-codes.txt
+.idea/
+*.iml
+.env
